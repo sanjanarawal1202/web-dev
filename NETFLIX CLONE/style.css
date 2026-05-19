@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@200;300;400;600;700;800;900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Martel+Sans:wght@200;300;400;600;700;800;900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Lato", serif;
+}
+
+body { 
+    background-color: black;
+}
+
+.main {
+    background-image: url("resources/background_img.jpg");
+    background-size: cover; 
+    height: 80vh;
+    position: relative;
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+div .box { 
+    height: 80vh;
+    width: 100vw;
+    opacity: 0.8;
+    background-color: black;
+    position: absolute ;
+    top : 0;
+}
+
+nav { 
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: auto;
+    width: 80vw;
+    height: 8vh;
+}
+
+nav img { 
+    width: 148px;
+    position: relative;
+    z-index: 1;
+}
+
+nav button { 
+    position: relative;
+    z-index: 1;
+}
+
+.content { 
+    height: 100%;
+    color: white;
+    display: flex;
+    position: relative;
+    z-index: 1;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-family: "Martel Sans", serif;
+    text-align: center;
+}
+
+.content > :first-child , .content > :nth-child(2){ 
+    font-weight: 900;
+    font-size: 56px;
+}
+
+.content :nth-child(3) {
+    font-size: 22px;
+    font-weight : 550;
+    padding-top : 20px;
+    padding-bottom : 30px;
+}
+
+.content :nth-child(4) {
+    font-size: 18px;
+    padding-bottom: 10px;
+}
+
+.transbutton { 
+    border: 1 px solid white;
+    border-radius: 5px;
+    background: rgba(0, 0, 0, 0.331);
+    color: white;
+}
+
+.emailbutton { 
+    padding: 24px 16px 8px;
+    width: 20vw;
+    margin: 20px;
+    text-align: left;
+}
+
