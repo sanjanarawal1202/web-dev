@@ -1,0 +1,164 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Wireframe</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; display: flex; }
+        .sidebar { width: 250px; background: #f4f4f4; padding: 20px; height: 100vh; }
+        .main-content { flex: 1; padding: 20px; }
+        .header { display: flex; justify-content: space-between; padding: 10px 0; }
+        .card { background: #fff; padding: 20px; margin: 10px 0; border-radius: 5px; box-shadow: 0px 0px 5px #ddd; }
+        .charts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <h2>Filters</h2>
+        <label>Country</label>
+        <input type="text" placeholder="Search...">
+        <label>City</label>
+        <input type="text" placeholder="Search...">
+        <label>Gender</label>
+        <select>
+            <option>All</option>
+            <option>Male</option>
+            <option>Female</option>
+        </select>
+    </div>
+    <div class="main-content">
+        <div class="header">
+            <h1>Dashboard</h1>
+            <span>User Profile</span>
+        </div>
+        <div class="card">Total Users: 21,065</div>
+        <div class="charts">
+            <div class="card">Signups Over Time (Line Chart)</div>
+            <div class="card">Top Countries & Cities (Bar/Map)</div>
+            <div class="card">Popular Degrees (Pie Chart)</div>
+            <div class="card">Social Media Signups (Bar Chart)</div>
+            <div class="card">Preferred Sponsors Analysis (Bar Chart)</div>
+        </div>
+    </div>
+</body>
+</html> -->
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Wireframe</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; display: flex; }
+        .sidebar { width: 250px; background: #f4f4f4; padding: 20px; height: 100vh; }
+        .main-content { flex: 1; padding: 20px; }
+        .header { display: flex; justify-content: space-between; padding: 10px 0; }
+        .card { background: #fff; padding: 20px; margin: 10px 0; border-radius: 5px; box-shadow: 0px 0px 5px #ddd; }
+        .charts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <h2>Filters</h2>
+        <label>Country</label>
+        <input type="text" placeholder="Search...">
+        <label>City</label>
+        <input type="text" placeholder="Search...">
+        <label>Gender</label>
+        <select>
+            <option>All</option>
+            <option>Male</option>
+            <option>Female</option>
+        </select>
+    </div>
+    <div class="main-content">
+        <div class="header">
+            <h1>Dashboard</h1>
+            <span>User Profile</span>
+        </div>
+        <div class="card">Total Users: 21,065</div>
+        <div class="card">Total Opportunities: 20,322</div>
+        <div class="charts">
+            <div class="card">Signups Over Time (Line Chart)</div>
+            <div class="card">Top Countries & Cities (Bar/Map)</div>
+            <div class="card">Popular Degrees (Pie Chart)</div>
+            <div class="card">Social Media Signups (Bar Chart)</div>
+            <div class="card">Preferred Sponsors Analysis (Bar Chart)</div>
+            <div class="card">Opportunities Participation Trends (Line Chart)</div>
+            <div class="card">Completion vs. Dropout Rates (Bar Chart)</div>
+            <div class="card">Top Rewarding Opportunities (List)</div>
+            <div class="card">Skills Gained & Earned Badges (Word Cloud/Bar Chart)</div>
+        </div>
+    </div>
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Excelerate Dashboard</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; display: flex; background: #f8f9fa; }
+        .sidebar { width: 280px; background: #343a40; color: white; padding: 20px; height: 100vh; }
+        .sidebar h2 { border-bottom: 2px solid #ffc107; padding-bottom: 10px; }
+        .sidebar label { display: block; margin-top: 15px; }
+        .sidebar input, .sidebar select { width: 100%; padding: 8px; margin-top: 5px; border-radius: 5px; border: none; }
+        .main-content { flex: 1; padding: 20px; }
+        .header { display: flex; justify-content: space-between; align-items: center; padding: 15px; background: white; border-radius: 8px; box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1); }
+        .header h1 { margin: 0; color: #343a40; }
+        .user-profile { background: #ffc107; padding: 10px 15px; border-radius: 20px; color: white; cursor: pointer; }
+        .card { background: white; padding: 20px; margin: 10px 0; border-radius: 8px; box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1); transition: transform 0.3s; }
+        .card:hover { transform: scale(1.02); }
+        .charts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+        .chart { background: white; padding: 20px; border-radius: 8px; box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1); text-align: center; }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <h2>Filters</h2>
+        <label>Country</label>
+        <input type="text" placeholder="Search...">
+        <label>City</label>
+        <input type="text" placeholder="Search...">
+        <label>Gender</label>
+        <select>
+            <option>All</option>
+            <option>Male</option>
+            <option>Female</option>
+        </select>
+        <label>Opportunity Category</label>
+        <select>
+            <option>All</option>
+            <option>Internships</option>
+            <option>Scholarships</option>
+            <option>Courses</option>
+        </select>
+    </div>
+    <div class="main-content">
+        <div class="header">
+            <h1>Excelerate Dashboard</h1>
+            <div class="user-profile">User Profile</div>
+        </div>
+        <div class="card">Total Users: <strong>21,065</strong></div>
+        <div class="card">Total Opportunities: <strong>20,322</strong></div>
+        <div class="charts">
+            <div class="chart">Signups Over Time (Line Chart)</div>
+            <div class="chart">Top 10 Countries & US Cities (Map/Bar Chart)</div>
+            <div class="chart">Opportunity Participation Trends (Line Chart)</div>
+            <div class="chart">Most Popular Opportunities (Bar Chart)</div>
+            <div class="chart">Completion vs. Dropout Rates (Stacked Bar Chart)</div>
+            <div class="chart">Demographics: Gender & Student Status (Pie Chart)</div>
+            <div class="chart">Top Skills Gained (Word Cloud/Bar Chart)</div>
+            <div class="chart">Total Scholarships Awarded & Top Opportunities (Bar Chart)</div>
+            <div class="chart">Comparison: Participation by Demographics (Grouped Bar Chart)</div>
+            <div class="chart">User-Opportunity Interaction Analysis (Heatmap)</div>
+        </div>
+    </div>
+</body>
+</html>
+
